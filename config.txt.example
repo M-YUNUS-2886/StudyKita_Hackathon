@@ -1,0 +1,8 @@
+# Copy this file to config.txt and put your real key after API_KEY=
+# config.txt is listed in .gitignore
+
+API_KEY=YOUR_API_KEY_HERE
+API_URL=https://api.ilmu.ai/anthropic
+MODEL=ilmu-glm-5.3
+
+SPOTIFY_CLIENT_ID=YOUR_SPOTIFY_CLIENT_ID_HERE
